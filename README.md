@@ -30,7 +30,7 @@ EmployeeBenefitsSystem/
 ├── EmployeeInfo.java
 ├── TCS.java
 ├── Accenture.java
-└── Main.java
+└── employeeBenefitSystem.java
 ```
 
 ---
@@ -123,10 +123,10 @@ git clone https://github.com/your-username/EmployeeBenefitsSystem.git
 javac *.java
 ```
 
-4. Run the main class.
+4. Run the employeeBenefitSystem class.
 
 ```bash
-java Main
+java employeeBenefitSystem
 ```
 
 ---
